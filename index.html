@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shortly helps you shorten links, keep them handy, and share them faster.">
+  <title>Frontend Mentor | Shortly URL shortening API</title>
+  <script>document.documentElement.classList.add("has-js");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-logo" href="#" aria-label="Shortly home">
+        <img src="./images/logo.svg" alt="Shortly">
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Open navigation menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" aria-label="Primary">
+        <div class="site-nav__panel" id="primary-navigation">
+          <ul class="site-nav__links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#resources">Resources</a></li>
+          </ul>
+
+          <div class="site-nav__auth">
+            <a class="site-nav__login" href="#login">Login</a>
+            <a class="button button--pill button--small" href="#signup">Sign Up</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1>More than just shorter links</h1>
+          <p>
+            Build your brand&apos;s recognition and get detailed insights on how your links are
+            performing.
+          </p>
+          <a class="button button--pill hero__cta" href="#shorten-form">Get Started</a>
+        </div>
+
+        <div class="hero__media">
+          <img
+            src="./images/illustration-working.svg"
+            alt="Person working at a desk beside a large monitor"
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="shortener" aria-labelledby="shortener-title">
+      <div class="container">
+        <h2 class="sr-only" id="shortener-title">Shorten a link</h2>
+
+        <form class="shortener-form" id="shorten-form" novalidate>
+          <div class="shortener-form__field">
+            <label class="sr-only" for="url-input">Enter a URL to shorten</label>
+            <input
+              id="url-input"
+              name="url"
+              type="url"
+              inputmode="url"
+              autocomplete="url"
+              placeholder="Shorten a link here..."
+              aria-describedby="url-error"
+              required
+            >
+            <p class="shortener-form__error" id="url-error" aria-live="polite"></p>
+          </div>
+
+          <button class="button shortener-form__submit" type="submit">Shorten It!</button>
+        </form>
+
+        <p class="sr-only" id="copy-status" aria-live="polite"></p>
+
+        <ul class="link-list" id="link-list" aria-label="Shortened links"></ul>
+      </div>
+    </section>
+
+    <section class="statistics" id="features" aria-labelledby="statistics-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="statistics-title">Advanced Statistics</h2>
+          <p>
+            Track how your links are performing across the web with our advanced statistics
+            dashboard.
+          </p>
+        </div>
+
+        <div class="statistics__grid">
+          <article class="stat-card">
+            <div class="stat-card__icon">
+              <img src="./images/icon-brand-recognition.svg" alt="" aria-hidden="true">
+            </div>
+            <h3>Brand Recognition</h3>
+            <p>
+              Boost your brand recognition with each click. Generic links don&apos;t mean a thing.
+              Branded links help instil confidence in your content.
+            </p>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-card__icon">
+              <img src="./images/icon-detailed-records.svg" alt="" aria-hidden="true">
+            </div>
+            <h3>Detailed Records</h3>
+            <p>
+              Gain insights into who is clicking your links. Knowing when and where people engage
+              with your content helps inform better decisions.
+            </p>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-card__icon">
+              <img src="./images/icon-fully-customizable.svg" alt="" aria-hidden="true">
+            </div>
+            <h3>Fully Customizable</h3>
+            <p>
+              Improve brand awareness and content discoverability through customizable links,
+              supercharging audience engagement.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="boost" id="pricing" aria-labelledby="boost-title">
+      <div class="container boost__inner">
+        <h2 id="boost-title">Boost your links today</h2>
+        <a class="button button--pill" href="#shorten-form">Get Started</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="resources">
+    <div class="container site-footer__inner">
+      <a class="site-footer__logo" href="#" aria-label="Shortly home">
+        <img src="./images/logo.svg" alt="Shortly">
+      </a>
+
+      <div class="site-footer__nav">
+        <section class="footer-group">
+          <h3>Features</h3>
+          <ul>
+            <li><a href="#shorten-form">Link Shortening</a></li>
+            <li><a href="#features">Branded Links</a></li>
+            <li><a href="#features">Analytics</a></li>
+          </ul>
+        </section>
+
+        <section class="footer-group">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="#resources">Blog</a></li>
+            <li><a href="#resources">Developers</a></li>
+            <li><a href="#resources">Support</a></li>
+          </ul>
+        </section>
+
+        <section class="footer-group">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="#company">About</a></li>
+            <li><a href="#company">Our Team</a></li>
+            <li><a href="#company">Careers</a></li>
+            <li><a href="#company">Contact</a></li>
+          </ul>
+        </section>
+      </div>
+
+      <ul class="social-links" id="company" aria-label="Social media">
+        <li>
+          <a href="https://www.facebook.com/frontendmentor" aria-label="Frontend Mentor on Facebook">
+            <img src="./images/icon-facebook.svg" alt="">
+          </a>
+        </li>
+        <li>
+          <a href="https://x.com/frontendmentor" aria-label="Frontend Mentor on X">
+            <img src="./images/icon-twitter.svg" alt="">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.pinterest.com/frontendmentor/" aria-label="Frontend Mentor on Pinterest">
+            <img src="./images/icon-pinterest.svg" alt="">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/frontendmentor/" aria-label="Frontend Mentor on Instagram">
+            <img src="./images/icon-instagram.svg" alt="">
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
